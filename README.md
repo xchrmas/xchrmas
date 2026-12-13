@@ -480,13 +480,25 @@
 
 ---
 
-## 📊 GitHub Stats
+## 🏆 Achievements & Milestones
 
 <div align="center">
 
-<img src="./trophies-v1-neon.svg" width="100%" alt="Trophies"/>
+<table>
+<tr>
+<td align="center">
 
-<br/><br/>
+**⚡ CODE VIBE PRODUCTION MILESTONES ⚡**
+
+<br/>
+
+<img src="./trophies-v1-neon.svg" width="98%" alt="CODE VIBE Trophies"/>
+
+</td>
+</tr>
+</table>
+
+<br/>
 
 ![Visitor Count](https://komarev.com/ghpvc/?username=xchrmas&style=for-the-badge&color=00d4ff&label=PROFILE+VIEWS&abbreviated=true)
 
