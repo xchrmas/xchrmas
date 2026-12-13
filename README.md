@@ -2,18 +2,12 @@
 
 <img src="./VibeBanner.gif" alt="CODE VIBE Banner" width="100%"/>
 
-</div>
-
-<div align="center">
-
----
-
-<div align="center">
+<br/><br/>
 
 ![Unity](https://img.shields.io/badge/Unity_6-000000?style=for-the-badge&logo=unity&logoColor=00d4ff)
 ![CSharp](https://img.shields.io/badge/C%23_12-239120?style=for-the-badge&logo=csharp&logoColor=white)
 ![DotNet](https://img.shields.io/badge/.NET_10-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![URP](https://img.shields.io/badge/URP_|_HDRP-000000?style=for-the-badge&logo=unity&logoColor=00d4ff)
+![URP](https://img.shields.io/badge/URP_%7C_HDRP-000000?style=for-the-badge&logo=unity&logoColor=00d4ff)
 ![DOTS](https://img.shields.io/badge/DOTS%2FECS-00C49A?style=for-the-badge&logo=unity&logoColor=white)
 ![UniTask](https://img.shields.io/badge/UniTask-00d4ff?style=for-the-badge&logo=dotnet&logoColor=000)
 ![Addressables](https://img.shields.io/badge/Addressables-FF6B35?style=for-the-badge&logo=unity&logoColor=white)
@@ -22,38 +16,21 @@
 ![R3](https://img.shields.io/badge/R3_Reactive-FFD700?style=for-the-badge&logo=dotnet&logoColor=000)
 ![Binance](https://img.shields.io/badge/Binance.Net-F3BA2F?style=for-the-badge&logo=binance&logoColor=000)
 ![Serilog](https://img.shields.io/badge/Serilog-1A73E8?style=for-the-badge&logo=dotnet&logoColor=white)
-![MIT](https://img.shields.io/badge/License-MIT-22c55e?style=for-the-badge)
 
-</div>
+<br/><br/>
 
----
-
-<div align="center">
-
-<table>
-<tr>
-<td align="center">
-  <a href="https://linkedin.com/in/alexander-demian">
-    <img src="https://img.shields.io/badge/💼%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-</td>
-<td align="center">
-  <a href="https://artstation.com/alexander-igame">
-    <img src="https://img.shields.io/badge/▲%20ArtStation-00d4ff?style=for-the-badge&logo=artstation&logoColor=white" alt="ArtStation"/>
-  </a>
-</td>
-<td align="center">
-  <a href="mailto:xcode.phantom.studio@gmail.com">
-    <img src="https://img.shields.io/badge/✉%20Gmail-F97316?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
-  </a>
-</td>
-<td align="center">
-  <a href="https://xchrmas.itch.io">
-    <img src="https://img.shields.io/badge/🎮%20itch.io-E53935?style=for-the-badge&logo=itch.io&logoColor=white" alt="itch.io"/>
-  </a>
-</td>
-</tr>
-</table>
+<a href="https://linkedin.com/in/alexander-demian">
+  <img src="https://img.shields.io/badge/💼%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+<a href="https://artstation.com/alexander-igame">
+  <img src="https://img.shields.io/badge/▲%20ArtStation-00d4ff?style=for-the-badge&logo=artstation&logoColor=white" alt="ArtStation"/>
+</a>
+<a href="mailto:xcode.phantom.studio@gmail.com">
+  <img src="https://img.shields.io/badge/✉%20Gmail-F97316?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
+</a>
+<a href="https://xchrmas.itch.io">
+  <img src="https://img.shields.io/badge/🎮%20itch.io-E53935?style=for-the-badge&logo=itch.io&logoColor=white" alt="itch.io"/>
+</a>
 
 </div>
 
@@ -79,12 +56,8 @@
 
 ## ⚡ About Me
 
-<div align="center">
-
-> **Unity Engineer** building production systems across Game Dev, AI Health Systems & Crypto Networks.
+> **Alexander Demian — Unity & .NET Engineer** building production systems across Game Dev, AI Health Systems & Crypto Networks.  
 > Clean Architecture · Zero GC · AI-integrated pipelines · Real-time everything · Ukraine · Open to remote
-
-</div>
 
 <br/>
 
@@ -103,7 +76,7 @@
 ![DOTS 2.0](https://img.shields.io/badge/DOTS_2.0-000?style=flat&logo=unity&logoColor=00d4ff)
 ![ECS](https://img.shields.io/badge/ECS-000?style=flat&logo=unity&logoColor=00d4ff)
 ![WebGPU](https://img.shields.io/badge/WebGPU-000?style=flat&logoColor=00d4ff)
-![URP](https://img.shields.io/badge/URP_/_HDRP-000?style=flat&logo=unity&logoColor=00d4ff)
+![URP / HDRP](https://img.shields.io/badge/URP_%2F_HDRP-000?style=flat&logo=unity&logoColor=00d4ff)
 ![Shader Graph](https://img.shields.io/badge/Shader_Graph-000?style=flat&logo=unity&logoColor=00d4ff)
 ![UniTask](https://img.shields.io/badge/UniTask-001828?style=flat&logoColor=00d4ff)
 ![DOTween](https://img.shields.io/badge/DOTween-001828?style=flat&logoColor=00d4ff)
@@ -124,7 +97,7 @@
 ![Compute Shaders](https://img.shields.io/badge/Compute_Shaders-001a1a?style=flat&logoColor=5efce8)
 ![GPU Raymarching](https://img.shields.io/badge/GPU_Raymarching-001a1a?style=flat&logoColor=5efce8)
 ![Post Processing](https://img.shields.io/badge/Post_Processing-001a1a?style=flat&logoColor=5efce8)
-![SSAO](https://img.shields.io/badge/SSAO_/_SSR-001a1a?style=flat&logoColor=5efce8)
+![SSAO / SSR](https://img.shields.io/badge/SSAO_%2F_SSR-001a1a?style=flat&logoColor=5efce8)
 ![GPU Instancing](https://img.shields.io/badge/GPU_Instancing-001a1a?style=flat&logoColor=5efce8)
 ![LOD Systems](https://img.shields.io/badge/LOD_Systems-001a1a?style=flat&logoColor=5efce8)
 ![Timeline](https://img.shields.io/badge/Timeline-001a1a?style=flat&logoColor=5efce8)
@@ -147,7 +120,7 @@
 ![CrewAI](https://img.shields.io/badge/CrewAI-2a0018?style=flat&logoColor=ec4899)
 ![MCP](https://img.shields.io/badge/MCP-2a0018?style=flat&logoColor=ec4899)
 ![Multi-Agent](https://img.shields.io/badge/Multi--Agent-2a0018?style=flat&logoColor=ec4899)
-![CoT](https://img.shields.io/badge/CoT_/_ReAct-2a0018?style=flat&logoColor=ec4899)
+![CoT / ReAct](https://img.shields.io/badge/CoT_%2F_ReAct-2a0018?style=flat&logoColor=ec4899)
 ![ONNX Runtime](https://img.shields.io/badge/ONNX_Runtime-2a0018?style=flat&logo=onnx&logoColor=ec4899)
 ![Unity Sentis](https://img.shields.io/badge/Unity_Sentis-2a0018?style=flat&logo=unity&logoColor=ec4899)
 
@@ -169,7 +142,7 @@
 ![Observer](https://img.shields.io/badge/Observer-001a0a?style=flat&logoColor=22c55e)
 ![CQRS](https://img.shields.io/badge/CQRS-001a0a?style=flat&logoColor=22c55e)
 ![IPC](https://img.shields.io/badge/IPC_Inter--process_Comm.-001a0a?style=flat&logoColor=22c55e)
-![Scrum](https://img.shields.io/badge/Scrum_/_Agile-001a0a?style=flat&logoColor=22c55e)
+![Scrum / Agile](https://img.shields.io/badge/Scrum_%2F_Agile-001a0a?style=flat&logoColor=22c55e)
 ![CI/CD](https://img.shields.io/badge/CI%2FCD_Unity-001a0a?style=flat&logo=githubactions&logoColor=22c55e)
 ![CMake](https://img.shields.io/badge/CMake-001a0a?style=flat&logoColor=22c55e)
 ![Integration Testing](https://img.shields.io/badge/Integration_Testing-001a0a?style=flat&logoColor=22c55e)
@@ -193,13 +166,13 @@
 ![DICOM](https://img.shields.io/badge/DICOM_CT%2FMRI-2a0018?style=flat&logoColor=ec4899)
 ![GPU Raymarching](https://img.shields.io/badge/GPU_Raymarching-2a0018?style=flat&logoColor=ec4899)
 ![ONNX Segmentation](https://img.shields.io/badge/ONNX_AI_Segmentation-2a0018?style=flat&logoColor=ec4899)
-![VTK](https://img.shields.io/badge/VTK_/_ITK-2a0018?style=flat&logoColor=ec4899)
+![VTK / ITK](https://img.shields.io/badge/VTK_%2F_ITK-2a0018?style=flat&logoColor=ec4899)
 ![CV Integration](https://img.shields.io/badge/Computer_Vision_Integration-2a0018?style=flat&logoColor=ec4899)
-![Native Plugins](https://img.shields.io/badge/Native_Plugins_/_C%23_Wrappers-2a0018?style=flat&logoColor=ec4899)
+![Native Plugins](https://img.shields.io/badge/Native_Plugins_%2F_C%23_Wrappers-2a0018?style=flat&logoColor=ec4899)
 ![AR Foundation](https://img.shields.io/badge/AR_Foundation-2a0018?style=flat&logoColor=ec4899)
-![XR](https://img.shields.io/badge/XR_/_Spatial_Anchors-2a0018?style=flat&logoColor=ec4899)
+![XR](https://img.shields.io/badge/XR_%2F_Spatial_Anchors-2a0018?style=flat&logoColor=ec4899)
 ![Tablet](https://img.shields.io/badge/Tablet_iOS%2FAndroid_Optimization-2a0018?style=flat&logoColor=ec4899)
-![NUnit](https://img.shields.io/badge/NUnit_/_Unity_Test_Framework-2a0018?style=flat&logoColor=ec4899)
+![NUnit](https://img.shields.io/badge/NUnit_%2F_Unity_Test_Framework-2a0018?style=flat&logoColor=ec4899)
 ![VContainer](https://img.shields.io/badge/VContainer-2a0018?style=flat&logoColor=ec4899)
 ![R3](https://img.shields.io/badge/R3_Reactive-2a0018?style=flat&logoColor=ec4899)
 
@@ -230,11 +203,11 @@
 ![Production](https://img.shields.io/badge/⚡_Production--grade-001828?style=flat&logoColor=00d4ff)
 ![Zero GC](https://img.shields.io/badge/🚫_Zero_GC_Allocations-001828?style=flat&logoColor=00d4ff)
 ![Zero Magic](https://img.shields.io/badge/🔢_Zero_Magic_Numbers-001828?style=flat&logoColor=00d4ff)
-![Zero DI](https://img.shields.io/badge/🧩_Zero_external_DI-001828?style=flat&logoColor=00d4ff)
-![Burst](https://img.shields.io/badge/⚙️_Burst_+_Job_System-001828?style=flat&logoColor=00d4ff)
+![Lightweight DI](https://img.shields.io/badge/🧩_Lightweight_DI_%28No_Reflection%29-001828?style=flat&logoColor=00d4ff)
+![Burst](https://img.shields.io/badge/⚙️_Burst_%2B_Job_System-001828?style=flat&logoColor=00d4ff)
 ![Memory Profiler](https://img.shields.io/badge/🔬_Memory_Profiler_clean-001828?style=flat&logoColor=00d4ff)
 ![Zero Reflection](https://img.shields.io/badge/🪞_Zero_reflection_runtime-001828?style=flat&logoColor=00d4ff)
-![Unit Testing](https://img.shields.io/badge/✓_Unit_Testing_(NUnit)-001828?style=flat&logoColor=00d4ff)
+![Unit Testing](https://img.shields.io/badge/✓_Unit_Testing_%28NUnit%29-001828?style=flat&logoColor=00d4ff)
 ![Code Review](https://img.shields.io/badge/✓_Code_Review_Culture-001828?style=flat&logoColor=00d4ff)
 ![Mentoring](https://img.shields.io/badge/🎓_Mentoring_Mid%2FJunior-001828?style=flat&logoColor=00d4ff)
 ![Custom Editor](https://img.shields.io/badge/🛠_Custom_Editor_Tools-001828?style=flat&logoColor=00d4ff)
@@ -253,11 +226,9 @@
 
 **📊 By the numbers**
 
-| | |
-|---|---|
-| 🎮 | **4** production projects |
-| 📈 | **5** live trading strategies |
-| 🌐 | **4** domains shipped |
+🎮 **4** production projects<br/>
+📈 **5** live trading strategies<br/>
+🌐 **4** domains shipped
 
 </td>
 
@@ -266,20 +237,24 @@
 
 **🔥 Currently Exploring**
 
-![Unity Sentis](https://img.shields.io/badge/Unity_Sentis_+_in--game_LLM_agents-001828?style=flat&logoColor=00d4ff)
+![Unity Sentis](https://img.shields.io/badge/Unity_Sentis_%2B_in--game_LLM_agents-001828?style=flat&logoColor=00d4ff)
 ![Agentic AI](https://img.shields.io/badge/Agentic_AI_in_gameplay_loops-2a0018?style=flat&logoColor=ec4899)
 ![IL2CPP](https://img.shields.io/badge/IL2CPP_pipeline_optimization-001828?style=flat&logoColor=00d4ff)
-![Deterministic](https://img.shields.io/badge/Deterministic_Physics_(multiplayer)-001a1a?style=flat&logoColor=5efce8)
-![TensorRT](https://img.shields.io/badge/TensorRT_/_CUDA_inference-001a1a?style=flat&logoColor=5efce8)
-![Physical AI](https://img.shields.io/badge/Physical_AI_(NVIDIA_Jetson)-001828?style=flat&logoColor=00d4ff)
-![AWS Bedrock](https://img.shields.io/badge/AWS_Bedrock_(Claude_in_product)-2a0018?style=flat&logoColor=ec4899)
+![Deterministic](https://img.shields.io/badge/Deterministic_Physics_%28multiplayer%29-001a1a?style=flat&logoColor=5efce8)
+![TensorRT](https://img.shields.io/badge/TensorRT_%2F_CUDA_inference-001a1a?style=flat&logoColor=5efce8)
+![Physical AI](https://img.shields.io/badge/Physical_AI_%28NVIDIA_Jetson%29-001828?style=flat&logoColor=00d4ff)
+![AWS Bedrock](https://img.shields.io/badge/AWS_Bedrock_%28Claude_in_product%29-2a0018?style=flat&logoColor=ec4899)
 
 </td>
 
 <!-- Open to -->
 <td width="25%" valign="top">
 
-<br/>
+**🤝 Open To**
+
+💼 Senior / Lead Unity roles<br/>
+🌍 Remote · EU / Global<br/>
+🚀 Game Dev · AI · MedTech · XR
 
 </td>
 
@@ -303,11 +278,13 @@
 
 **3D Space Shooter — rebuilt from scratch**
 
-- ✅ MVP Architecture · Custom Service Locator
-- ✅ Object Pool HashSet O(1) · Enemy FSM
-- ✅ C# events · Zero UniRx · Zero magic numbers
+✅ MVP Architecture · Custom Service Locator<br/>
+✅ Object Pool HashSet O(1) · Enemy FSM<br/>
+✅ C# events · Zero UniRx · Zero magic numbers
 
 `Addressables` `UniTask` `DOTween` `Shader Graph`
+
+<br/>
 
 [![Play](https://img.shields.io/badge/▶%20Play%20Now-FF2449?style=for-the-badge&logo=itch.io&logoColor=white)](https://dynamic-game-technologies.itch.io/spaceship-battle)
 [![Code](https://img.shields.io/badge/Source-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/xchrmas/spaceship-battle)
@@ -324,11 +301,13 @@
 
 **3D Medical Visualization Platform**
 
-- ✅ DICOM CT/MRI loading · GPU Raymarching
-- ✅ AI auto-segmentation via ONNX Runtime
-- ✅ MVVM + Clean Architecture · AR Foundation
+✅ DICOM CT/MRI loading · GPU Raymarching<br/>
+✅ AI auto-segmentation via ONNX Runtime<br/>
+✅ MVVM + Clean Architecture · AR Foundation
 
 `VContainer` `R3` `ONNX Runtime` `AR Foundation`
+
+<br/>
 
 [![Code](https://img.shields.io/badge/Source-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/xchrmas/health-vision)
 
@@ -348,11 +327,13 @@
 
 **5 Trading Strategies · Real-time**
 
-- ✅ Spot Grid · Futures Martingale · TWAP · DCA
-- ✅ Real-time Binance WebSocket · TradFi Combo
-- ✅ Threading.Channels · High-throughput concurrency
+✅ Spot Grid · Futures Martingale · TWAP · DCA<br/>
+✅ Real-time Binance WebSocket · TradFi Combo<br/>
+✅ Threading.Channels · High-throughput concurrency
 
 `Binance.Net` `Serilog` `Spectre.Console`
+
+<br/>
 
 [![Code](https://img.shields.io/badge/Source-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/xchrmas/Cryptocurrency-Bots)
 
@@ -363,16 +344,18 @@
 ### 🌌 Galactic Empire
 
 ![Unity](https://img.shields.io/badge/Unity_6_LTS-000?style=flat-square&logo=unity&logoColor=7f7fdd)
-![C#](https://img.shields.io/badge/C%23_13-.NET_10-239120?style=flat-square&logo=csharp&logoColor=white)
+![C#](https://img.shields.io/badge/C%23_12-239120?style=flat-square&logo=csharp&logoColor=white)
 ![DOTS](https://img.shields.io/badge/DOTS%2FECS-00C49A?style=flat-square&logo=unity&logoColor=white)
 
 **Sci-Fi 4X RTS · Procedurally generated universe**
 
-- ✅ DOTS/ECS + Burst · Vertical Slice · CQRS · DDD
-- ✅ AI Fleet — Behavior Trees · GOAP · ML-Agents
-- ✅ Netcode Multiplayer · CSP · WFC Proc-Gen
+✅ DOTS/ECS + Burst · Vertical Slice · CQRS · DDD<br/>
+✅ AI Fleet — Behavior Trees · GOAP · ML-Agents<br/>
+✅ Netcode Multiplayer · CSP · WFC Proc-Gen
 
 `VContainer` `R3` `Unity Sentis` `VFX Graph`
+
+<br/>
 
 [![Code](https://img.shields.io/badge/Source-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/xchrmas/Galactic-Empire)
 
@@ -434,8 +417,7 @@
 | Technology | Version | Purpose |
 |---|---|---|
 | Unity | 6000.3.12f1 LTS | Engine |
-| C# | 13.0 | Language |
-| .NET | 10 | Runtime |
+| C# | 12.0 | Language |
 | URP | Built-in | Render Pipeline + Forward+ |
 | DOTS / ECS | 1.3+ | Data-oriented entity systems |
 | Burst Compiler | Latest | SIMD-optimized job compilation |
@@ -504,12 +486,7 @@
 
 <img src="./trophies-v1-neon.svg" width="100%" alt="Trophies"/>
 
-</div>
-
-
----
-
-<div align="center">
+<br/><br/>
 
 ![Visitor Count](https://komarev.com/ghpvc/?username=xchrmas&style=for-the-badge&color=00d4ff&label=PROFILE+VIEWS&abbreviated=true)
 
